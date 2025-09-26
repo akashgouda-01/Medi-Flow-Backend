@@ -8,7 +8,7 @@ import (
 	"mediflow/backend/internal/config"
 	"mediflow/backend/internal/models"
 
-	"github.comcom/gin-gonic/gin"
+	"github.com/gin-gonic/gin"
 	"go.mongodb.org/mongo-driver/bson"
 	"go.mongodb.org/mongo-driver/bson/primitive"
 )
